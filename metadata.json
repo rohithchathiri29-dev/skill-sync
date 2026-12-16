@@ -1,0 +1,6 @@
+{
+  "name": "SKILL-SYNC",
+  "description": "SKILL-SYNC Module 1: Animated glassmorphism authentication portal for hackathons, ideathons, summits, RT project teams, and RT project ideas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
