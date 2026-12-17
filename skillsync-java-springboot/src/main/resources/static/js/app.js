@@ -403,7 +403,7 @@
     const colA = el('div', 'col-lg-6');
     const cardA = el('div', 'card ss-card p-4 h-100');
     cardA.appendChild(el('p', 'small fw-semibold text-info mb-1', 'Option A'));
-    cardA.appendChild(el('h3', 'h5 text-white fw-bold mb-2', 'Create a Team (Free Fire Style)'));
+    cardA.appendChild(el('h3', 'h5 text-white fw-bold mb-2', 'Create a Team'));
     cardA.appendChild(
       el('p', 'small text-secondary mb-3', `Your Participant ID: ${registration.participantId}. Creating a team generates a unique 6-character Team ID and makes you Team Leader.`)
     );
